@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sim-drift-after-speedup
+expected_outcome: |
+  The agent traces the current code, compares it step by step to the reference with a tolerance, separates float summation noise (from step 4) from the first real divergence (step 19, y wrap-around lost its negative branch), then finds the second divergence at step 240 (drag memo keyed by cell only, stale after the wind changes), fixes both while keeping the cache, shows the full trace matches, and shows the run is still fast.
+context:
+  scaffold_script: place-files.sh

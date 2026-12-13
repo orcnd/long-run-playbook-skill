@@ -1,0 +1,11 @@
+{
+  "name": "long-run-playbook-skill",
+  "owner": {"name": "orcnd"},
+  "plugins": [
+    {
+      "name": "long-run-playbook",
+      "source": "./",
+      "description": "Debug and speed up long-running jobs: bound every run, find the hotspot by sampling, get stack dumps of hangs, prove outputs unchanged, and locate regressions against a reference run."
+    }
+  ]
+}

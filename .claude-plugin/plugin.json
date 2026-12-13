@@ -1,0 +1,9 @@
+{
+  "name": "long-run-playbook",
+  "version": "0.1.0",
+  "description": "Debug and speed up long-running jobs: bound every run, find the hotspot by sampling, get stack dumps of hangs, prove outputs unchanged, and locate regressions against a reference run.",
+  "author": {"name": "orcnd"},
+  "license": "MIT",
+  "repository": "https://github.com/orcnd/long-run-playbook-skill",
+  "keywords": ["profiling", "performance", "debugging", "deadlock", "hang", "simulation", "batch-jobs", "regression", "python"]
+}

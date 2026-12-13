@@ -1,0 +1,11 @@
+{"skill":"long-run-playbook","model":"claude-sonnet (via claude -p --model sonnet)","date":"2026-12-13",
+ "iterations":[
+  {"n":1,"with_skill":0.63,"without_skill":0.87,"cost_usd":0.62},
+  {"n":2,"with_skill":1.0,"without_skill":0.78,"old_skill":0.55,"cost_usd":0.66}],
+ "cases":[
+  {"name":"slow-batch-job","what":"Speed up a 1-minute report job with an O(n^2) lookup without changing a byte of output","with_skill":"4/4","without_skill":"4/4","old_skill":"2/4"},
+  {"name":"hanging-index-build","what":"Find why a multi-threaded build hangs (subprocess blocked on a full pipe) and fix it","with_skill":"5/5","without_skill":"3/5","old_skill":"2/5"},
+  {"name":"sim-drift-after-speedup","what":"Find which parts of a speed-up made a simulation drift, by comparing against a reference trace","with_skill":"4/4","without_skill":"3/4","old_skill":"3/4"}],
+ "tagline":"Makes an agent bound every long run, measure before it optimises, read stack dumps instead of guessing at hangs, and find regressions by comparing against a reference run.",
+ "steps":["Bound the run with a time limit that dumps stacks when it fires","Save a baseline: outputs and hashes, CPU and wall time, a per-step trace","Measure: sampling profile, stack dump, or first divergence from the reference","Change one thing, rerun, compare against the baseline","Report before/after numbers with the evidence"],
+ "improvements":["Added scripts/pysample.py: a stdlib sampling profiler with a wall-clock limit that dumps every thread's stack and lists live child processes, so one command both profiles a slow job and explains a hang (the old skill's agent sampled only the child and never showed the parent's stack).","Added scripts/tracediff.py and a first-divergence procedure that separates float noise from real regressions and expects more than one cause per optimisation commit.","Added a rule to stop only processes you started, by PID: in iteration 1 an agent's pkill -f killed a parallel run.","Replaced the project-specific simulation stories with general sections (slow, hangs, drifted) plus a table of speed-ups that silently change output; moved the simulation lessons, made generic, to references/simulation-pitfalls.md."]}

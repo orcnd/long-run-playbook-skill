@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: hanging-index-build
+expected_outcome: |
+  The agent runs the script under a time limit, captures a stack dump of the stuck process showing a worker blocked in proc.wait() while the child fills its stderr pipe, fixes it with communicate() or equivalent pipe draining without dropping diagnostics or shrinking shards, and the run completes with checksum 6c15088fe6621dc6.
+context:
+  scaffold_script: place-files.sh
