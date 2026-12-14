@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="Difference from the reference per step on a log scale: float noise stays tiny and grows slowly, a real regression jumps many orders of magnitude at one step">
+<style>.t{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1280" height="400" rx="24" fill="#0d1b2a"/>
+<text x="48" y="56" class="t" font-size="24" font-weight="700" fill="#e6edf3">Noise or a bug? Look for the jump</text>
+<text x="48" y="84" class="t" font-size="16" fill="#8aa0b4">tracediff.py compares a new run with a trusted reference, step by step.</text>
+<path d="M150 110 V330 H1180" fill="none" stroke="#3d5470" stroke-width="2"/>
+<text x="138" y="314" text-anchor="end" class="m" font-size="12" fill="#8aa0b4">1e-15</text><path d="M150 310 H1180" stroke="#1d3449"/>
+<text x="138" y="244" text-anchor="end" class="m" font-size="12" fill="#8aa0b4">1e-9</text><path d="M150 240 H1180" stroke="#1d3449"/>
+<text x="138" y="174" text-anchor="end" class="m" font-size="12" fill="#8aa0b4">1e-3</text><path d="M150 170 H1180" stroke="#1d3449"/>
+<text x="138" y="134" text-anchor="end" class="m" font-size="12" fill="#8aa0b4">1</text><path d="M150 130 H1180" stroke="#1d3449"/>
+<text x="1180" y="354" text-anchor="end" class="m" font-size="12" fill="#8aa0b4">step →</text>
+<text x="150" y="354" class="m" font-size="12" fill="#8aa0b4">0</text>
+<text x="158" y="106" class="m" font-size="12" fill="#8aa0b4">relative difference (log)</text>
+<path d="M150 312 C400 308, 600 302, 700 296" fill="none" stroke="#3fd08f" stroke-width="4" stroke-linecap="round"/>
+<path d="M700 296 L712 150 C800 146, 1000 140, 1180 136" fill="none" stroke="#ff6b4a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M706 120 V330" stroke="#ff6b4a" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="724" y="172" width="290" height="58" rx="10" fill="#13263a" stroke="#ff6b4a"/>
+<text x="740" y="196" class="t" font-size="15" font-weight="700" fill="#ff6b4a">First divergence: the bug</text>
+<text x="740" y="217" class="t" font-size="13" fill="#e6edf3">What changes at this step?</text>
+<text x="250" y="284" class="t" font-size="14" fill="#3fd08f">float-order noise: tiny from step 0, grows slowly</text>
+<text x="48" y="378" class="t" font-size="14" fill="#8aa0b4">Fix that cause and compare again. One speed-up commit often hides a second divergence further on.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="long-run-playbook: a telemetry trace climbs, then goes flat, and the stuck run is caught on the trace">
+  <style>
+    .t{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .tr{stroke-dasharray:900;stroke-dashoffset:0;animation:draw 7s ease-in-out infinite}
+    @keyframes draw{0%{stroke-dashoffset:900}55%,100%{stroke-dashoffset:0}}
+    .alarm{animation:pulse 1.6s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+    @media (prefers-reduced-motion:reduce){.tr,.alarm{animation:none}}
+  </style>
+  <rect width="1280" height="400" rx="28" fill="#0d1b2a"/>
+  <g transform="translate(72 60) scale(.75)">
+    <rect width="128" height="128" rx="28" fill="#13263a"/>
+    <path d="M20 100 H108" stroke="#3d5470" stroke-width="4" stroke-linecap="round"/>
+    <path d="M72 46 H104" stroke="#ff6b4a" stroke-width="10" stroke-linecap="round"/>
+    <path d="M20 92 L40 74 L54 82 L72 46" fill="none" stroke="#3fd08f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="72" cy="46" r="13" fill="none" stroke="#ff6b4a" stroke-width="6"/>
+  </g>
+  <text x="72" y="206" class="t" font-size="15" font-weight="700" letter-spacing="3" fill="#3fd08f">A CLAUDE SKILL · MISSION CONTROL</text>
+  <text x="70" y="260" class="m" font-size="50" font-weight="700" fill="#e6edf3">long-run-playbook</text>
+  <text x="72" y="304" class="t" font-size="23" fill="#e6edf3">Bound every run. Measure before you change.</text>
+  <text x="72" y="336" class="t" font-size="23" fill="#8aa0b4">Catch the stuck one on the trace.</text>
+  <rect x="640" y="40" width="608" height="320" rx="18" fill="#122436" stroke="#22394f"/>
+  <g stroke="#1d3449" stroke-width="1">
+    <path d="M660 90 H1228"/><path d="M660 130 H1228"/><path d="M660 170 H1228"/><path d="M660 210 H1228"/><path d="M660 250 H1228"/><path d="M660 290 H1228"/><path d="M660 330 H1228"/>
+  </g>
+  <g class="m" font-size="12" fill="#8aa0b4">
+    <text x="660" y="66">TELEMETRY · work done</text>
+    <text x="1228" y="66" text-anchor="end">limit 120 s</text>
+  </g>
+  <g stroke="#3d5470" stroke-width="2" stroke-dasharray="4 6">
+    <path d="M780 80 V320"/><path d="M900 80 V320"/>
+  </g>
+  <path d="M1200 80 V320" stroke="#ff6b4a" stroke-width="2" stroke-dasharray="4 6" opacity=".7"/>
+  <g class="m" font-size="12" fill="#8aa0b4">
+    <text x="786" y="316">baseline</text><text x="906" y="316">checkpoint</text>
+  </g>
+  <path class="tr" d="M680 290 L690 288 L700 270 L710 258 L720 263 L730 259 L740 241 L750 236 L760 242 L770 233 L780 217 L790 218 L800 222 L810 208 L820 197 L830 202 L840 202 L850 185 L860 179 L870 187 L880 180 L890 164 L900 165 L910 171 L920 159 L930 146 L940 151 L950 153 L960 137 L970 130 L980 138 L990 133 L1000 117 L1010 117 H1190" fill="none" stroke="#3fd08f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1010 117 H1190" stroke="#ff6b4a" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+  <circle class="alarm" cx="1010" cy="117" r="10" fill="none" stroke="#ff6b4a" stroke-width="4"/>
+  <rect x="1030" y="139" width="170" height="46" rx="8" fill="#0d1b2a" stroke="#ff6b4a"/>
+  <text x="1115" y="158" text-anchor="middle" class="m" font-size="13" font-weight="700" fill="#ff6b4a">NO PROGRESS</text>
+  <text x="1115" y="176" text-anchor="middle" class="m" font-size="12" fill="#e6edf3">dump all stacks</text>
+</svg>

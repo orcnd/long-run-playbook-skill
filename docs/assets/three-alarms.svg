@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="470" viewBox="0 0 1280 470" role="img" aria-label="Three alarms and their instruments: slow uses the sampling profiler, hangs uses a stack dump at the time limit, drifted uses a trace comparison against a reference">
+<style>.t{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1280" height="470" rx="24" fill="#0d1b2a"/>
+<text x="48" y="56" class="t" font-size="24" font-weight="700" fill="#e6edf3">Three alarms, three instruments</text>
+<text x="48" y="84" class="t" font-size="16" fill="#8aa0b4">Read the alarm, use its instrument, act on what it shows. Never guess from the code first.</text>
+<g class="t" font-size="13" font-weight="700" letter-spacing="2" fill="#8aa0b4"><text x="48" y="128">ALARM</text><text x="330" y="128">INSTRUMENT</text><text x="620" y="128">IT SHOWS</text><text x="930" y="128">THEN</text></g>
+<rect x="40" y="150" width="1200" height="70" rx="12" fill="#13263a" stroke="#22394f"/>
+<circle cx="68" cy="185" r="8" fill="#ff6b4a"/>
+<text x="88" y="181" class="m" font-size="16" font-weight="700" fill="#ff6b4a">SLOW</text>
+<text x="88" y="203" class="t" font-size="14" fill="#8aa0b4">job takes forever</text>
+<rect x="322" y="168" width="270" height="34" rx="8" fill="#3fd08f"/><text x="457" y="190" text-anchor="middle" class="m" font-size="14" font-weight="700" fill="#0d1b2a">pysample.py</text>
+<text x="620" y="191" class="t" font-size="15" fill="#e6edf3">hottest lines, CPU vs wall</text>
+<text x="930" y="191" class="t" font-size="14" fill="#8aa0b4">fix the top line, prove output byte-identical</text>
+<path d="M300 185 h12 m-5 -5 l5 5 l-5 5" fill="none" stroke="#3d5470" stroke-width="2"/>
+<path d="M600 185 h12 m-5 -5 l5 5 l-5 5" fill="none" stroke="#3d5470" stroke-width="2"/>
+<path d="M910 185 h12 m-5 -5 l5 5 l-5 5" fill="none" stroke="#3d5470" stroke-width="2"/>
+<rect x="40" y="236" width="1200" height="70" rx="12" fill="#13263a" stroke="#22394f"/>
+<circle cx="68" cy="271" r="8" fill="#ff6b4a"/>
+<text x="88" y="267" class="m" font-size="16" font-weight="700" fill="#ff6b4a">HANGS</text>
+<text x="88" y="289" class="t" font-size="14" fill="#8aa0b4">sits there, no output</text>
+<rect x="322" y="254" width="270" height="34" rx="8" fill="#3fd08f"/><text x="457" y="276" text-anchor="middle" class="m" font-size="14" font-weight="700" fill="#0d1b2a">pysample.py --timeout</text>
+<text x="620" y="277" class="t" font-size="15" fill="#e6edf3">every thread's stack + live children</text>
+<text x="930" y="277" class="t" font-size="14" fill="#8aa0b4">match the frame: pipe, lock, queue, loop</text>
+<path d="M300 271 h12 m-5 -5 l5 5 l-5 5" fill="none" stroke="#3d5470" stroke-width="2"/>
+<path d="M600 271 h12 m-5 -5 l5 5 l-5 5" fill="none" stroke="#3d5470" stroke-width="2"/>
+<path d="M910 271 h12 m-5 -5 l5 5 l-5 5" fill="none" stroke="#3d5470" stroke-width="2"/>
+<rect x="40" y="322" width="1200" height="70" rx="12" fill="#13263a" stroke="#22394f"/>
+<circle cx="68" cy="357" r="8" fill="#ff6b4a"/>
+<text x="88" y="353" class="m" font-size="16" font-weight="700" fill="#ff6b4a">DRIFTED</text>
+<text x="88" y="375" class="t" font-size="14" fill="#8aa0b4">drifted after a speed-up</text>
+<rect x="322" y="340" width="270" height="34" rx="8" fill="#3fd08f"/><text x="457" y="362" text-anchor="middle" class="m" font-size="14" font-weight="700" fill="#0d1b2a">tracediff.py</text>
+<text x="620" y="363" class="t" font-size="15" fill="#e6edf3">first step that leaves the reference</text>
+<text x="930" y="363" class="t" font-size="14" fill="#8aa0b4">fix that cause, compare again</text>
+<path d="M300 357 h12 m-5 -5 l5 5 l-5 5" fill="none" stroke="#3d5470" stroke-width="2"/>
+<path d="M600 357 h12 m-5 -5 l5 5 l-5 5" fill="none" stroke="#3d5470" stroke-width="2"/>
+<path d="M910 357 h12 m-5 -5 l5 5 l-5 5" fill="none" stroke="#3d5470" stroke-width="2"/>
+<text x="48" y="430" class="t" font-size="15" fill="#e6edf3">Hang with low CPU: it is waiting (I/O, lock, child, pipe). Hang at 100% CPU: it is a loop.</text>
+<text x="48" y="452" class="t" font-size="13" fill="#8aa0b4">pysample.py prints cpu/wall, so one number tells the two apart.</text>
+</svg>

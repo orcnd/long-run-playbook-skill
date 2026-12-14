@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="The run loop: bound, baseline, measure, change one thing, report; repeat measure and change until the goal metric is met">
+<style>.t{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1280" height="400" rx="24" fill="#0d1b2a"/>
+<text x="48" y="56" class="t" font-size="24" font-weight="700" fill="#e6edf3">Flight plan for every run</text>
+<text x="48" y="84" class="t" font-size="16" fill="#8aa0b4">Each step swaps a wait or a guess for a short measurement.</text>
+<path d="M110 200 H1170" stroke="#3d5470" stroke-width="4"/>
+<path d="M850 160 C850 110, 610 110, 610 160" fill="none" stroke="#3fd08f" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M616 150 l-6 10 l-6 -10" fill="none" stroke="#3fd08f" stroke-width="3" stroke-linejoin="round"/>
+<text x="730" y="112" text-anchor="middle" class="t" font-size="14" fill="#3fd08f">compare with baseline, repeat until the goal is met</text>
+<rect x="50" y="176" width="160" height="48" rx="10" fill="#3fd08f" stroke="#3fd08f" stroke-width="2"/>
+<text x="130" y="207" text-anchor="middle" class="t" font-size="18" font-weight="700" fill="#0d1b2a">Bound</text>
+<text x="130" y="252" text-anchor="middle" class="m" font-size="13" fill="#8aa0b4">T1</text>
+<text x="130" y="280" text-anchor="middle" class="t" font-size="15" fill="#e6edf3">a time limit that</text>
+<text x="130" y="301" text-anchor="middle" class="t" font-size="15" fill="#e6edf3">dumps stacks</text>
+<rect x="290" y="176" width="160" height="48" rx="10" fill="#13263a" stroke="#3fd08f" stroke-width="2"/>
+<text x="370" y="207" text-anchor="middle" class="t" font-size="18" font-weight="700" fill="#e6edf3">Baseline</text>
+<text x="370" y="252" text-anchor="middle" class="m" font-size="13" fill="#8aa0b4">T2</text>
+<text x="370" y="280" text-anchor="middle" class="t" font-size="15" fill="#e6edf3">outputs + hashes,</text>
+<text x="370" y="301" text-anchor="middle" class="t" font-size="15" fill="#e6edf3">CPU, wall, trace</text>
+<rect x="530" y="176" width="160" height="48" rx="10" fill="#13263a" stroke="#3fd08f" stroke-width="2"/>
+<text x="610" y="207" text-anchor="middle" class="t" font-size="18" font-weight="700" fill="#e6edf3">Measure</text>
+<text x="610" y="252" text-anchor="middle" class="m" font-size="13" fill="#8aa0b4">T3</text>
+<text x="610" y="280" text-anchor="middle" class="t" font-size="15" fill="#e6edf3">profile, stack dump</text>
+<text x="610" y="301" text-anchor="middle" class="t" font-size="15" fill="#e6edf3">or first divergence</text>
+<rect x="770" y="176" width="160" height="48" rx="10" fill="#13263a" stroke="#3fd08f" stroke-width="2"/>
+<text x="850" y="207" text-anchor="middle" class="t" font-size="18" font-weight="700" fill="#e6edf3">Change one</text>
+<text x="850" y="252" text-anchor="middle" class="m" font-size="13" fill="#8aa0b4">T4</text>
+<text x="850" y="280" text-anchor="middle" class="t" font-size="15" fill="#e6edf3">rerun under the</text>
+<text x="850" y="301" text-anchor="middle" class="t" font-size="15" fill="#e6edf3">same bounds</text>
+<rect x="1010" y="176" width="160" height="48" rx="10" fill="#3fd08f" stroke="#3fd08f" stroke-width="2"/>
+<text x="1090" y="207" text-anchor="middle" class="t" font-size="18" font-weight="700" fill="#0d1b2a">Report</text>
+<text x="1090" y="252" text-anchor="middle" class="m" font-size="13" fill="#8aa0b4">T5</text>
+<text x="1090" y="280" text-anchor="middle" class="t" font-size="15" fill="#e6edf3">before/after numbers</text>
+<text x="1090" y="301" text-anchor="middle" class="t" font-size="15" fill="#e6edf3">with the evidence</text>
+<text x="48" y="360" class="t" font-size="14" fill="#8aa0b4">Stop only what you started: keep the PID and kill that. A pkill by name once killed a parallel test run.</text>
+</svg>

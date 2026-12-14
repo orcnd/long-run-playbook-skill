@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>long-run-playbook · Claude skill</title><meta name="description" content="Makes an agent bound every long run, measure before it optimises, read stack dumps instead of guessing at hangs, and find regressions by comparing against a reference run.">
+<title>long-run-playbook · Claude skill</title><link rel="icon" type="image/svg+xml" href="assets/logo.svg"><meta name="description" content="Makes an agent bound every long run, measure before it optimises, read stack dumps instead of guessing at hangs, and find regressions by comparing against a reference run.">
 <style>
-:root{--bg:#f6f4ef;--ink:#1d1f1c;--muted:#5d625a;--line:#e2ded4;--acc:#1f6b4f;--soft:#e3efe8;--surf:#fffdf9;--grey:#beb9b0}
+:root{--bg:#f6f4ef;--ink:#1d1f1c;--muted:#5d625a;--line:#e2ded4;--acc:#1d7f57;--soft:#ddf1e7;--surf:#fffdf9;--grey:#beb9b0}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Avenir Next",system-ui,sans-serif}
 .wrap{max-width:1040px;margin:0 auto;padding:0 28px}
 section{min-height:100vh;display:flex;align-items:center;border-bottom:1px solid var(--line);padding:72px 0}
@@ -11,7 +11,7 @@ section>.wrap{width:100%}
 h1{font:500 clamp(40px,6vw,76px)/1.02 ui-monospace,Menlo,monospace;letter-spacing:-.02em;margin:0 0 22px}
 h2{font:500 clamp(28px,3.6vw,44px)/1.1 Georgia,serif;margin:0 0 28px}
 .lede{font:400 clamp(21px,2.4vw,28px)/1.35 Georgia,serif;max-width:30ch;margin:0 0 30px}
-.gif{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.fig{width:100%;border-radius:14px;display:block;margin:0 0 22px}
 .btn{display:inline-block;padding:12px 18px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;transition:transform .15s,background .15s}
 .btn:hover{background:var(--acc);transform:translateY(-1px)}
 ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
@@ -35,12 +35,13 @@ ul.imp{padding-left:20px}ul.imp li{margin-bottom:8px}
 <section><div class="wrap">
 <p class="eyebrow">Claude skill · orcnd · MIT</p><h1>long-run-playbook</h1><p class="lede">Makes an agent bound every long run, measure before it optimises, read stack dumps instead of guessing at hangs, and find regressions by comparing against a reference run.</p>
 <p><a class="btn" href="https://github.com/orcnd/long-run-playbook-skill">View on GitHub</a></p>
-<img class="gif reveal" src="demo.gif" alt="Animated overview of long-run-playbook: how it works, test results, install commands">
+<img class="fig reveal" src="assets/header.svg" alt="long-run-playbook: bound every run, measure before you change, catch the stuck one on the trace">
 </div></section>
-<section><div class="wrap reveal"><h2>How it works</h2><ol class="steps"><li>Bound the run with a time limit that dumps stacks when it fires</li><li>Save a baseline: outputs and hashes, CPU and wall time, a per-step trace</li><li>Measure: sampling profile, stack dump, or first divergence from the reference</li><li>Change one thing, rerun, compare against the baseline</li><li>Report before/after numbers with the evidence</li></ol></div></section>
+<section><div class="wrap reveal"><h2>Alarms and instruments</h2><img class="fig" src="assets/three-alarms.svg" alt="Slow, hangs, drifted: each with its instrument"></div></section>
+<section><div class="wrap reveal"><h2>How it works</h2><img class="fig" src="assets/how-it-works.svg" alt="Bound, baseline, measure, change one thing, report"><ol class="steps"><li>Bound the run with a time limit that dumps stacks when it fires</li><li>Save a baseline: outputs and hashes, CPU and wall time, a per-step trace</li><li>Measure: sampling profile, stack dump, or first divergence from the reference</li><li>Change one thing, rerun, compare against the baseline</li><li>Report before/after numbers with the evidence</li></ol></div></section>
+<section><div class="wrap reveal"><h2>Reading the trace</h2><img class="fig" src="assets/first-divergence.svg" alt="Float noise stays tiny; a regression jumps at one step"></div></section>
 <section><div class="wrap reveal"><h2>Test results with Sonnet</h2>
-<div class="legend"><span><i style="background:var(--grey)"></i>without the skill</span><span><i style="background:var(--acc)"></i>with the skill</span></div>
-<div class="bars" id="bars"><div class="grp"><div class="bar o" data-h="87%"><span>87%</span></div><div class="bar w" data-h="63%"><span>63%</span></div></div><div class="grp"><div class="bar o" data-h="78%"><span>78%</span></div><div class="bar w" data-h="100%"><span>100%</span></div></div></div><div class="lbl"><div>iteration 1</div><div>iteration 2</div></div>
+<img class="fig" src="assets/results.svg" alt="Test results per case, with and without the skill">
 <p style="color:var(--muted);font-size:14px;margin-top:22px">Each case runs the same prompt with and without the skill through <code>claude -p --model sonnet</code>; a separate Sonnet run grades every assertion against the files and transcript. Sonnet cost for all test runs: $1.28.</p>
 </div></section>
 <section><div class="wrap reveal"><h2>Test cases</h2>

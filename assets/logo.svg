@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="long-run-playbook logo: a telemetry trace that rises and then goes flat, caught by a marker">
+  <rect width="128" height="128" rx="28" fill="#0d1b2a"/>
+  <path d="M20 100 H108" stroke="#3d5470" stroke-width="4" stroke-linecap="round"/>
+  <path d="M72 46 H104" stroke="#ff6b4a" stroke-width="10" stroke-linecap="round"/>
+    <path d="M20 92 L40 74 L54 82 L72 46" fill="none" stroke="#3fd08f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="72" cy="46" r="13" fill="none" stroke="#ff6b4a" stroke-width="6"/>
+</svg>
